@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/profile-header.svg" width="100%" alt="Avish Sinha · AI engineering and open source" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/avish-sinha/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
   <a href="mailto:avishsinha10@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-613F57?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
   <a href="https://www.kaggle.com/avish006"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-156481?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" /></a>
