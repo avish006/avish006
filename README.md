@@ -66,21 +66,6 @@ Outside of tech, I play chess, follow Formula 1, and listen to classical music. 
 - **Gives students a step-by-step study plan, topic-specific Q&A, and notes in one place.** Our team used it to revise for end-of-term exams and reached the CodeVerse finals. [Team demo](https://www.linkedin.com/posts/abhay-tyagi-61329a28a_hackathon-ai-webdevelopment-activity-7351263617926782978-T5me)
 - A React frontend calls Flask endpoints to generate roadmaps and lesson content. The backend adds Google Search results as context for generation, and Supabase handles authentication and stores users’ learning paths. Built with Abhay Tyagi, Ashish Vishwakarma, and Vaibhav Arora.
 
-### [Indian Startup Funding](https://github.com/avish006/Startup-Analysis)
-
-- **Lets readers compare where funding went and how deal activity changed over time.** The dashboard shows funding by industry and city, surfaces investors by deal count, and exports the filtered records as CSV for further analysis.
-- Standardizes industry and city names with pandas, aggregates deal amounts by month and year, and presents the results in Streamlit with filters for year, industry, and startup.
-
-### [Crypto Trading Analysis](https://github.com/avish006/Crypto-Trading-Data-Analysis)
-
-- **Shows how trading performance varied across market sentiment regimes.** Few of the **32 accounts** in the sample showed consistent profits during Extreme Fear. The analysis reports drawdown alongside returns so readers can compare the risk taken across accounts.
-- Uses pandas in a Jupyter notebook to align trade-level profit and loss with Fear & Greed Index data. Compares accounts using Sharpe and Sortino ratios, maximum drawdown, win rate, and profit factor.
-
-### [Bank Loan Dashboard](https://github.com/avish006/Power-BI-Bank-Loan-Dashboard)
-
-- **Makes it easier to see where lending volume and charge-offs are concentrated.** The Power BI dashboard lets readers compare funded and repaid amounts, loan status, and borrower segments to identify patterns worth investigating.
-- Uses PostgreSQL to aggregate applications, funded amounts, receipts, interest rates, and debt-to-income ratios by month and state. Calculates the portfolio’s charge-off rate from recorded loan statuses.
-
 ---
 
 ## Hackathons & Achievements
