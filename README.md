@@ -1,10 +1,10 @@
-![Hey There!](./assets/profile/avish.svg)
+[![Hello, There! — drawn over my actual contribution calendar](./assets/profile/avish.svg)](https://github.com/avish006?tab=overview)
 
-I’m Avish. I like building things I’ll reach for again. My teammates and I made [Pathwise](https://github.com/crowaltz24/pathwise), a study planner, for a hackathon and ended up using it to revise for our own exams. I built [Playerr](https://github.com/avish006/Playerr), a little Windows music player, for much the same reason. I wanted to skip tracks without leaving my editor, and I liked the idea of the album art spinning on my desktop like a record.
+I’m Avish. I like building things I’ll reach for again. My teammates and I made [Pathwise](https://github.com/crowaltz24/pathwise) for a hackathon and used it to revise for our exams. I built [Playerr](https://github.com/avish006/Playerr) to keep music controls within reach, with album art spinning like a record.
 
-I started in data science, exploring questions like where startup funding goes in India. I still share experiments on Kaggle. These days I build AI tools I can check for myself. In [DocuMind](https://github.com/avish006/DocuMind), I can jump from an answer to the chart or passage behind it. In [Agent Lenz](https://github.com/avish006/Agent-Lenz), I can replay a refund agent’s decisions and see exactly how it approved a purchase that was too old to qualify.
+I started in data science, exploring questions like where startup funding goes in India, and still share experiments on Kaggle. These days I build AI tools I can check for myself. [DocuMind](https://github.com/avish006/DocuMind) links answers to their source pages; [Agent Lenz](https://github.com/avish006/Agent-Lenz) lets me replay an agent’s decisions and catch mistakes.
 
-Some projects start with everyday frustrations. My [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent) brings openings from different job boards into one shortlist and shows which skills match. [ClinicVaani](https://github.com/avish006/ClinicVaani-Hosted) lets someone book a clinic visit in Hindi, English, or Hinglish. I also enjoy building for other developers. I published [upstash-haystack](https://github.com/avish006/upstash_haystack) so anyone using Haystack can plug Upstash Vector into a search pipeline.
+My [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent) brings openings into one ranked shortlist. [ClinicVaani](https://github.com/avish006/ClinicVaani-Hosted) handles appointment requests in Hindi, English, and Hinglish. I also contribute to open source through [upstash-haystack](https://github.com/avish006/upstash_haystack), connecting Haystack pipelines to Upstash Vector.
 
 Away from code, I play chess, follow Formula 1, listen to classical music, and read about history.
 

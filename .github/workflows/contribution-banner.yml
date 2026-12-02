@@ -1,0 +1,32 @@
+name: Refresh contribution greeting
+on:
+  schedule:
+    - cron: '31 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/update_contribution_banner.py
+      - .github/workflows/contribution-banner.yml
+permissions:
+  contents: write
+concurrency:
+  group: contribution-banner
+  cancel-in-progress: false
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render actual GitHub calendar
+        run: python3 scripts/update_contribution_banner.py
+      - name: Save banner
+        run: |
+          git add assets/profile/avish.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh contribution greeting'
+            git pull --rebase
+            git push
+          fi
