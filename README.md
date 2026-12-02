@@ -31,39 +31,12 @@ I’m Avish, a final-year computer science student at VIT Bhopal, graduating in 
 
 ## Tech stack
 
-**Core tools**
-
-<img src="./assets/profile/stack/python.svg" height="34" alt="Python">
-<img src="./assets/profile/stack/pytorch.svg" height="34" alt="PyTorch">
-<img src="./assets/profile/stack/scikitlearn.svg" height="34" alt="scikit-learn">
-<img src="./assets/profile/stack/fastapi.svg" height="34" alt="FastAPI">
-<img src="./assets/profile/stack/postgresql.svg" height="34" alt="PostgreSQL">
-<img src="./assets/profile/stack/docker.svg" height="34" alt="Docker">
-
-**Retrieval**
-
-<img src="./assets/profile/stack/haystack.svg" height="34" alt="Haystack">
-<img src="./assets/profile/stack/meta.svg" height="34" alt="FAISS">
-<img src="./assets/profile/stack/bm25.svg" height="34" alt="BM25">
-<img src="./assets/profile/stack/bge.svg" height="34" alt="BGE embeddings">
-<img src="./assets/profile/stack/upstash.svg" height="34" alt="Upstash Vector">
-
-**Agents and evaluation**
-
-<img src="./assets/profile/stack/langgraph.svg" height="34" alt="LangGraph">
-<img src="./assets/profile/stack/langchain.svg" height="34" alt="LangChain">
-<img src="./assets/profile/stack/crewai.svg" height="34" alt="CrewAI">
-<img src="./assets/profile/stack/modelcontextprotocol.svg" height="34" alt="MCP">
-<img src="./assets/profile/stack/deepeval.svg" height="34" alt="DeepEval">
-<img src="./assets/profile/stack/ragas.svg" height="34" alt="Ragas">
-
-**Data and deployment**
-
-<img src="./assets/profile/stack/sql.svg" height="34" alt="SQL">
-<img src="./assets/profile/stack/pandas.svg" height="34" alt="pandas">
-<img src="./assets/profile/stack/numpy.svg" height="34" alt="NumPy">
-<img src="./assets/profile/stack/huggingface.svg" height="34" alt="Hugging Face">
-<img src="./assets/profile/stack/githubactions.svg" height="34" alt="GitHub Actions">
+<table>
+  <tr><td><strong>Core tools</strong></td><td><img src="./assets/profile/stack/python.svg" height="29" alt="Python">&nbsp;<img src="./assets/profile/stack/pytorch.svg" height="29" alt="PyTorch">&nbsp;<img src="./assets/profile/stack/scikitlearn.svg" height="29" alt="scikit-learn">&nbsp;<img src="./assets/profile/stack/fastapi.svg" height="29" alt="FastAPI">&nbsp;<img src="./assets/profile/stack/postgresql.svg" height="29" alt="PostgreSQL">&nbsp;<img src="./assets/profile/stack/docker.svg" height="29" alt="Docker"></td></tr>
+  <tr><td><strong>Retrieval</strong></td><td><img src="./assets/profile/stack/haystack.svg" height="29" alt="Haystack">&nbsp;<img src="./assets/profile/stack/meta.svg" height="29" alt="FAISS">&nbsp;<img src="./assets/profile/stack/bm25.svg" height="29" alt="BM25">&nbsp;<img src="./assets/profile/stack/bge.svg" height="29" alt="BGE embeddings">&nbsp;<img src="./assets/profile/stack/upstash.svg" height="29" alt="Upstash Vector"></td></tr>
+  <tr><td><strong>Agents and evaluation</strong></td><td><img src="./assets/profile/stack/langgraph.svg" height="29" alt="LangGraph">&nbsp;<img src="./assets/profile/stack/langchain.svg" height="29" alt="LangChain">&nbsp;<img src="./assets/profile/stack/crewai.svg" height="29" alt="CrewAI">&nbsp;<img src="./assets/profile/stack/modelcontextprotocol.svg" height="29" alt="MCP">&nbsp;<img src="./assets/profile/stack/deepeval.svg" height="29" alt="DeepEval">&nbsp;<img src="./assets/profile/stack/ragas.svg" height="29" alt="Ragas"></td></tr>
+  <tr><td><strong>Data and deployment</strong></td><td><img src="./assets/profile/stack/sql.svg" height="29" alt="SQL">&nbsp;<img src="./assets/profile/stack/pandas.svg" height="29" alt="pandas">&nbsp;<img src="./assets/profile/stack/numpy.svg" height="29" alt="NumPy">&nbsp;<img src="./assets/profile/stack/huggingface.svg" height="29" alt="Hugging Face">&nbsp;<img src="./assets/profile/stack/githubactions.svg" height="29" alt="GitHub Actions"></td></tr>
+</table>
 
 ## Competitions and notebooks
 
