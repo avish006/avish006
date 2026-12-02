@@ -1,14 +1,16 @@
 [![Hello, There! — drawn over my actual contribution calendar](./assets/profile/avish.svg)](https://github.com/avish006?tab=overview)
 
-I’m Avish. I like building things I’ll reach for again. My teammates and I made [Pathwise](https://github.com/crowaltz24/pathwise) for a hackathon and used it to revise for our exams. I built [Playerr](https://github.com/avish006/Playerr) to keep music controls within reach, with album art spinning like a record.
+Hey, I'm Avish! I'm currently studying Computer Science at VIT Bhopal and spend a good chunk of my time experimenting with AI and building things that I find interesting.
 
-I started in data science, exploring questions like where startup funding goes in India, and still share experiments on Kaggle. These days I build AI tools I can check for myself. [DocuMind](https://github.com/avish006/DocuMind) links answers to their source pages; [Agent Lenz](https://github.com/avish006/Agent-Lenz) lets me replay an agent’s decisions and catch mistakes.
+I started out with data science, exploring datasets, participating in competitions and publishing notebooks on Kaggle. Over time, I became more interested in what I could actually build with everything I was learning, which eventually led me towards AI engineering.
 
-My [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent) brings openings into one ranked shortlist. [ClinicVaani](https://github.com/avish006/ClinicVaani-Hosted) handles appointment requests in Hindi, English, and Hinglish. I also contribute to open source through [upstash-haystack](https://github.com/avish006/upstash_haystack), connecting Haystack pipelines to Upstash Vector.
+Some of my projects started out of pretty simple needs. My friends and I built [Pathwise](https://github.com/crowaltz24/pathwise) at a hackathon and ended up using it to prepare for our own exams. Being someone who listens to a lot of music, I also built [Playerr](https://github.com/avish006/Playerr), complete with a little spinning vinyl-style album cover.
 
-Away from code, I play chess, follow Formula 1, listen to classical music, and read about history.
+More recently, I've been exploring RAG, AI agents and how to make them more reliable through projects like [DocuMind](https://github.com/avish006/DocuMind) and [Agent Lenz](https://github.com/avish006/Agent-Lenz). I've also experimented with automating job discovery through my [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent), multilingual voice AI with [ClinicVaani](https://github.com/avish006/ClinicVaani-Hosted), and ventured into open source with [upstash-haystack](https://github.com/avish006/upstash_haystack).
 
-I’m finishing my CS degree at VIT Bhopal in 2027 and looking for an **AI engineering internship**.
+Outside of tech, I'm into chess, Formula 1, classical music and history. There's a good chance I'll spend as much time reading about some obscure historical event as I will exploring a new AI paper.
+
+I'm graduating in 2027 and currently looking for **AI engineering internship opportunities**. Always happy to connect with people building interesting things!
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
