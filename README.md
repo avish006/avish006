@@ -32,7 +32,7 @@ Graduating in 2027 · Open to **AI Engineering Internships**
 
 ## Competitions and notebooks
 
-My [Kaggle notebooks](https://www.kaggle.com/avish006/code) have earned **100+ forks and 150+ upvotes**. I placed **181st of 1,500+** in the Shell AI fuel blend prediction challenge. At CodeVerse, our team reached the finals with [Pathwise](https://github.com/crowaltz24/pathwise), a study planner we used for our own exams.
+My Kaggle notebooks have earned **100+ forks and 150+ upvotes**. I placed **181st of 1,500+** in the Shell AI fuel blend prediction challenge. Also ranked **42nd of 6000+** at Flipkart's Gridlock 2.0 ML competition. At CodeVerse, our team reached the finals with [Pathwise](https://github.com/crowaltz24/pathwise), a study planner we used for our own exams.
 
 <p align="center">
 <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=avish006&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github&amp;border_color=30363D&amp;rank_icon=github" width="49%" alt="Avish's GitHub stats: stars, commits, pull requests, issues, and contributions"></a> <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=avish006&amp;theme=github-dark-blue&amp;border=30363D" width="49%" alt="Avish's GitHub streak: total contributions, current streak, and longest streak"></a>
