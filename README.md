@@ -2,17 +2,12 @@
   <img src="./assets/banner.svg" width="100%" />
 </p>
 
-Hey, I'm Avish! I'm currently studying Computer Science at VIT Bhopal and spend a good chunk of my time experimenting with AI and building things that I find interesting.
-
-I started out with data science, exploring datasets, participating in competitions and publishing notebooks on Kaggle. Over time, I became more interested in what I could actually build with everything I was learning, which eventually led me towards AI engineering.
-
-Some of my projects started out of pretty simple needs. My friends and I built [Pathwise](https://github.com/crowaltz24/pathwise) at a hackathon and ended up using it to prepare for our own exams. Being someone who listens to a lot of music, I also built [Playerr](https://github.com/avish006/Playerr), complete with a little spinning vinyl-style album cover.
-
-More recently, I've been exploring RAG, AI agents and how to make them more reliable through projects like [DocuMind](https://github.com/avish006/DocuMind) and [Agent Lenz](https://github.com/avish006/Agent-Lenz). I've also experimented with automating job discovery through my [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent), multilingual voice AI with [ClinicVaani](https://github.com/avish006/ClinicVaani-Hosted), and ventured into open source with [upstash-haystack](https://github.com/avish006/upstash_haystack).
-
-Outside of tech, I'm into chess, Formula 1, classical music and history. There's a good chance I'll spend as much time reading about some obscure historical event as I will exploring a new AI paper.
-
-I'm graduating in 2027 and currently looking for **AI engineering internship opportunities**. Always happy to connect with people building interesting things!
+Hey, I'm Avish! A Computer Science student at VIT Bhopal who enjoys experimenting with AI and building things out of curiosity.
+I started with data science, exploring datasets, competing and sharing notebooks on Kaggle, before finding my way into AI engineering.
+These days, I'm exploring RAG, context engineering, harness engineering, AI agents, MCP integrations, multilingual voice AI, agent evaluation and workflow automation.
+I enjoy contributing to open source and occasionally building side projects just because I want them to exist.
+Outside of tech, I'm into chess, Formula 1, classical music and history.
+I'm graduating in 2027 and currently looking for **AI engineering internship opportunities**.
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
