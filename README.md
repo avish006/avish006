@@ -12,10 +12,12 @@ I’m finishing my CS degree at VIT Bhopal in 2027 and looking for an **AI engin
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
-<p>
-  <a href="https://www.kaggle.com/avish006/code"><img src="./assets/profile/kaggle-card.svg" width="274" alt="Kaggle Notebooks Expert · peak rank 1,429 of 60,000+"></a>
-  <a href="https://haystack.deepset.ai/integrations/upstash/"><img src="./assets/profile/contribution.svg" width="274" alt="upstash-haystack · published Python package"></a>
-  <a href="https://leetcode.com/u/avish006/"><img src="./assets/profile/leetcode.svg" width="274" alt="Avish’s LeetCode progress, including easy, medium and hard problems solved"></a>
+<p align="center">
+<a href="https://www.kaggle.com/avish006/code"><img src="./assets/profile/kaggle-card.svg" width="33%" alt="Kaggle Notebooks Expert · peak rank 1,429 of 60,000+"></a> <a href="https://haystack.deepset.ai/integrations/upstash/"><img src="./assets/profile/contribution.svg" width="33%" alt="upstash-haystack · published Python package"></a> <a href="https://leetcode.com/u/avish006/"><img src="./assets/profile/leetcode.svg" width="33%" alt="Avish’s LeetCode progress, including easy, medium and hard problems solved"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/avish006?tab=overview"><img src="./assets/profile/github-overview.svg" width="49.5%" alt="GitHub overview: original public repositories, stars earned, and merged pull requests"></a> <a href="https://github.com/avish006?tab=repositories"><img src="./assets/profile/github-languages.svg" width="49.5%" alt="Primary languages of my public non-fork repositories"></a>
 </p>
 
 ## Featured projects
