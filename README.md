@@ -1,82 +1,59 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/avish-sinha/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="mailto:avishsinha10@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-613F57?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
-  <a href="https://www.kaggle.com/avish006"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-156481?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" /></a>
-  <a href="https://leetcode.com/u/avish006/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-785119?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" /></a>
-</p>
+![Avish Sinha · AI engineering and applied ML](./assets/profile/avish.svg)
 
-## About me
+I build tools for two questions I keep running into with AI systems: **Where did that answer come from?** And **why did the agent take that step?**
 
-I’m Avish, a final-year B.Tech Computer Science student specializing in AI and ML at VIT Bhopal (2027). I build retrieval systems for long documents and tools for tracing and evaluating AI agents. I’m open to **AI engineering internships**.
+I’m a final-year CS student at VIT Bhopal (2027), specializing in AI and ML and open to **AI engineering internships**. [LinkedIn](https://www.linkedin.com/in/avish-sinha/) · [Email me](mailto:avishsinha10@gmail.com)
 
-I’m curious and a little competitive. When a Kaggle run goes well, I like to change the setup and see if the result holds up. I bring that same curiosity to building AI tools, especially when an agent takes a step I didn’t expect.
+[![Kaggle Notebooks Expert. Peak rank 1,429 of 60,000+. One silver and five bronze medals.](./assets/profile/kaggle.svg)](https://www.kaggle.com/avish006)
 
-I keep up with AI and data engineering news, especially new language models and how AI systems manage context and memory.
+## Selected work
 
-Outside of tech, I play chess, follow Formula 1, and listen to classical music. I read widely, especially about history, and enjoy historical films.
+### [DocuMind](https://github.com/avish006/DocuMind) · Asking a PDF to show its evidence
 
-## Tech stack
+Ask about a chart or passage, then jump from the answer to the page that supports it. On a regression set of **12 questions across two synthetic PDFs**, adding retrieval and evidence checks moved citation accuracy from **0/8 to 8/8** on the answerable questions. The dashboard lets you inspect the trace behind an individual answer.
 
-**Languages**  
-![Python](https://img.shields.io/badge/Python-26342B?style=flat&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-26342B?style=flat&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-26342B?style=flat&logo=postgresql&logoColor=white)
+[Watch the walkthrough](https://github.com/avish006/DocuMind#video-walkthrough) · [Try the reader](https://avish006-documind.hf.space) · [Inspect the evaluations](https://github.com/avish006/DocuMind#evaluation-results)
 
-**GenAI and agents**  
-![LangChain](https://img.shields.io/badge/LangChain-26342B?style=flat&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-26342B?style=flat&logo=langgraph&logoColor=white) ![CrewAI](https://img.shields.io/badge/CrewAI-26342B?style=flat&logo=crewai&logoColor=white) ![Haystack](https://img.shields.io/badge/Haystack-26342B?style=flat) ![RAG](https://img.shields.io/badge/RAG-26342B?style=flat) ![MCP](https://img.shields.io/badge/MCP-26342B?style=flat&logo=modelcontextprotocol&logoColor=white) ![LoRA / PEFT](https://img.shields.io/badge/LoRA%20%2F%20PEFT-26342B?style=flat) ![Pydantic](https://img.shields.io/badge/Pydantic-26342B?style=flat&logo=pydantic&logoColor=white)
+### [Agent Lenz](https://github.com/avish006/Agent-Lenz) · Debugging an agent’s decisions
 
-**LLM evaluation**  
-![DeepEval](https://img.shields.io/badge/DeepEval-26342B?style=flat) ![LLM-as-a-Judge](https://img.shields.io/badge/LLM--as--a--Judge-26342B?style=flat) ![G-Eval](https://img.shields.io/badge/G--Eval-26342B?style=flat)
+A refund agent approved an **82-day-old purchase** under a **30-day policy**. I built a trace inspector to see which calls ran, then added a check before pricing and ticketing. Replaying the same seven saved cases took unexpected simulated refund tickets from **2 to 0**.
 
-**ML and data tools**  
-![PyTorch](https://img.shields.io/badge/PyTorch-26342B?style=flat&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-26342B?style=flat&logo=scikitlearn&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-26342B?style=flat&logo=huggingface&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-26342B?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-26342B?style=flat&logo=numpy&logoColor=white)
+[See the before-and-after traces](https://github.com/avish006/Agent-Lenz#readme) · [Inspect the replay results](https://github.com/avish006/Agent-Lenz#results)
 
-**Backend and deployment**  
-![FastAPI](https://img.shields.io/badge/FastAPI-26342B?style=flat&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-26342B?style=flat&logo=docker&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-26342B?style=flat) ![Upstash Vector](https://img.shields.io/badge/Upstash%20Vector-26342B?style=flat&logo=upstash&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-26342B?style=flat&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-26342B?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-26342B?style=flat&logo=githubactions&logoColor=white)
+### [Upstash for Haystack](https://github.com/avish006/upstash_haystack) · Open-source retrieval
 
----
+I built a Python integration that lets Haystack pipelines store documents in Upstash Vector and search them with dense or hybrid retrieval. It’s published on PyPI and listed in Haystack’s integration directory.
 
-## Featured projects
+[Install the package](https://pypi.org/project/upstash-haystack/) · [Haystack directory](https://haystack.deepset.ai/integrations/upstash/) · [Merged contribution](https://github.com/deepset-ai/haystack-integrations/pull/560)
 
-### [Agent Lenz](https://github.com/avish006/Agent_Eval)
+<details>
+<summary><strong>More projects</strong> · Research, job search, and education</summary>
 
-- **Pinpoints where a tool-calling agent goes wrong.** On seven scripted refund cases, tool correctness passed **7/7** and task completion passed **6/7**. The traces surfaced an unnecessary pricing lookup before the refund eligibility check. [Benchmark results](https://github.com/avish006/Agent_Eval#empirical-benchmark-results)
-- Captures LangChain traces and scores tool selection, call arguments, plan adherence, step efficiency, task completion, and answer quality with DeepEval. The Gemma 4 judge validates structured output with Pydantic and uses exponential backoff on rate limits.
+- [Deep Research Agent](https://github.com/avish006/deep-research-agent) turns a question into a source-linked report. LangGraph coordinates planning, search, and section-by-section drafting.
+- [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent) ranks openings against a résumé and shows which skills matched. The search is available through FastAPI and MCP.
+- [Pathwise](https://github.com/crowaltz24/pathwise) helped our team revise for exams with study plans, Q&A, and notes. We reached the CodeVerse finals. [Team demo](https://www.linkedin.com/posts/abhay-tyagi-61329a28a_hackathon-ai-webdevelopment-activity-7351263617926782978-T5me)
 
-### [DocuMind](https://github.com/avish006/Rag-Project)
+</details>
 
-- **Lets readers ask about text and figures while keeping the original PDF in view.** Tested on **10+ PDFs**, including books of **700–900 pages**. A content-hash cache reuses the index on repeat uploads. [Streamlit version](https://github.com/avish006/Streamlit-Rag-Deployment)
-- Extracts text and images with PyMuPDF, ranks text chunks by combining BM25 with BGE embeddings indexed in FAISS, and uses CLIP and on-demand OCR to add context when users ask about a figure.
+## What I build with
 
-### [upstash-haystack](https://github.com/avish006/upstash_haystack)
+<img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/python.svg"> Python &nbsp; <img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/pytorch.svg"> PyTorch &nbsp; <img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/scikitlearn.svg"> scikit-learn
 
-- **Lets Haystack users add serverless vector search to a retrieval pipeline.** The package is installable from PyPI and listed in the Haystack integration directory. [PyPI](https://pypi.org/project/upstash-haystack/) · [Haystack directory](https://haystack.deepset.ai/integrations/upstash/) · [Merged PR](https://github.com/deepset-ai/haystack-integrations/pull/560)
-- Implements a document store with batch writes and nested metadata-filter translation. The retrievers support dense search and hybrid dense/sparse search via Reciprocal Rank Fusion. GitHub Actions runs unit tests across Python 3.10–3.13 and live integration tests on 3.12.
+<img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/fastapi.svg"> FastAPI &nbsp; <img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/postgresql.svg"> PostgreSQL &nbsp; <img height="26" width="26" align="absmiddle" alt="" src="./assets/profile/docker.svg"> Docker
 
-### [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent)
-
-- **Gives candidates a single ranked shortlist across job boards.** Results include matched skills and links to the original postings, so candidates can see where their résumé fits and decide which openings to review first.
-- Gemma 4 extracts search terms from a PDF résumé and chat prompt. A CrewAI workflow combines results from JobSpy, RSS feeds, and SearXNG/Crawl4AI. It deduplicates by title and company, ranks with equally weighted skill overlap and TF-IDF cosine similarity, and exposes search through FastAPI and an optional MCP tool.
-
-### [Deep Research Agent](https://github.com/avish006/deep-research-agent)
-
-- **Turns a broad question into a source-linked research brief.** Readers can watch the search and drafting stages in React, then follow citations in the Markdown report to check the evidence behind its findings.
-- LangGraph coordinates a Gemma 4 planner, a search node that scores URLs using credibility heuristics and extracts page text without LLM calls, and a writer that drafts the report section by section. An Express API streams progress through server-sent events.
-
-### [Pathwise](https://github.com/crowaltz24/pathwise)
-
-- **Gives students a step-by-step study plan, topic-specific Q&A, and notes in one place.** Our team used it to revise for end-of-term exams and reached the CodeVerse finals. [Team demo](https://www.linkedin.com/posts/abhay-tyagi-61329a28a_hackathon-ai-webdevelopment-activity-7351263617926782978-T5me)
-- A React frontend calls Flask endpoints to generate roadmaps and lesson content. The backend adds Google Search results as context for generation, and Supabase handles authentication and stores users’ learning paths. Built with Abhay Tyagi, Ashish Vishwakarma, and Vaibhav Arora.
-
----
-
-## Hackathons & Achievements
-
-| Achievement | Result |
+| In practice | Tools |
 | --- | --- |
-| **Kaggle Expert** | Peak rank **1,429 / 60,000+** (Top 3%) · 1 Silver + 5 Bronze medals · 100+ forks · 150+ upvotes |
-| **Flipkart Gridlock 2.0** | Ranked **42 / 6,912** — national-level engineering challenge |
-| **Shell AI Hackathon** | Ranked **181 / 1,500+** — fuel blend property prediction (ML) |
-| **CodeVerse Hackathon** | **Finalist** — built *Pathwise*, an AI-powered EdTech study platform |
-| **DSA / Competitive Programming** | **500+ problems** solved across LeetCode, GeeksforGeeks & Codeforces |
+| Document retrieval | Haystack, BM25, FAISS, BGE embeddings, Upstash Vector |
+| Agent workflows and evaluation | LangChain, LangGraph, CrewAI, MCP, DeepEval, Ragas |
+| Data and delivery | SQL, pandas, NumPy, Hugging Face, GitHub Actions |
+
+## Beyond the repos
+
+On Kaggle, I like changing one part of an experiment and seeing whether the result holds up. My notebooks have earned **100+ forks and 150+ upvotes**. [Explore my notebooks](https://www.kaggle.com/avish006/code)
+
+- **Flipkart Gridlock 2.0** — ranked 42nd of 6,912.
+- **Shell AI Hackathon** — ranked 181st of 1,500+ for fuel blend property prediction.
+- **Competitive programming** — solved 500+ problems across LeetCode, GeeksforGeeks, and Codeforces. [LeetCode](https://leetcode.com/u/avish006/)
 
 <details>
 <summary>Credentials</summary>
@@ -86,8 +63,4 @@ Outside of tech, I play chess, follow Formula 1, and listen to classical music. 
 
 </details>
 
----
-
-## Let’s connect
-
-I’m happy to talk about document retrieval, agent evaluation, or internship opportunities. [LinkedIn](https://www.linkedin.com/in/avish-sinha/) · [Email](mailto:avishsinha10@gmail.com)
+Away from the keyboard, I play chess, follow Formula 1, and listen to classical music.
