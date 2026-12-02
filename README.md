@@ -36,10 +36,10 @@ My Kaggle notebooks have earned **100+ forks and 150+ upvotes**. I placed **181s
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img src="https://github-stats-extended.vercel.app/api?username=avish006&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github&amp;border_color=30363D&amp;rank_icon=github&amp;v=20261203" width="49%" alt="GitHub Stats" />
+    <img src="./assets/profile/stats.svg" width="49%" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img src="https://streak-stats.demolab.com?user=avish006&amp;theme=github-dark-blue&amp;border=30363D&amp;v=20261203" width="49%" alt="GitHub Streak" />
+    <img src="./assets/profile/streak.svg" width="49%" alt="GitHub Streak" />
   </a>
 </p>
 
