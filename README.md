@@ -2,12 +2,13 @@
   <img src="./assets/banner.svg" width="100%" />
 </p>
 
-Hey, I'm Avish! A Computer Science student at VIT Bhopal who enjoys experimenting with AI and building things out of curiosity.
-I started with data science, exploring datasets, competing and sharing notebooks on Kaggle, before finding my way into AI engineering.
-These days, I'm exploring RAG, context engineering, harness engineering, AI agents, MCP integrations, multilingual voice AI, agent evaluation and workflow automation.
-I enjoy contributing to open source and occasionally building side projects just because I want them to exist.
+Hey, I'm Avish! A Computer Science student at VIT Bhopal who enjoys experimenting with AI and building things out of curiosity. I started with data science before finding my way into AI engineering.
+
+These days, I'm exploring **RAG, Context Engineering, Harness Engineering, AI Agents, MCPs, Voice AI and Workflow Automation.** I also enjoy contributing to open source and building side projects just because I want them to exist.
+
 Outside of tech, I'm into chess, Formula 1, classical music and history.
-I'm graduating in 2027 and currently looking for **AI engineering internship opportunities**.
+
+Graduating in 2027 · Open to **AI Engineering Internships**
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
