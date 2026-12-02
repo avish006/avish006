@@ -1,4 +1,15 @@
 <p align="center">
+  <a href="https://www.linkedin.com/in/avish-sinha/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:avishsinha10@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.kaggle.com/avish006/code"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/avish006/"><img src="https://img.shields.io/badge/LeetCode-282828?style=for-the-badge&logo=leetcode&logoColor=FFA116" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" />
+</p>
+
+<p align="center">
   <img src="./assets/banner.svg" width="100%" />
 </p>
 
@@ -9,8 +20,6 @@ These days, I'm exploring **RAG, Context Engineering, Harness Engineering, AI Ag
 Outside of tech, I'm into chess, Formula 1, classical music and history.
 
 Graduating in 2027 · Open to **AI Engineering Internships**
-
-[LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
 <p align="center">
 <a href="https://www.kaggle.com/avish006/code"><img src="./assets/profile/kaggle-card.svg" width="33%" alt="Kaggle Notebooks Expert · peak rank 1,429 of 60,000+"></a> <a href="https://haystack.deepset.ai/integrations/upstash/"><img src="./assets/profile/contribution.svg" width="33%" alt="upstash-haystack · published Python package"></a> <a href="https://leetcode.com/u/avish006/"><img src="./assets/profile/leetcode.svg" width="33%" alt="Avish’s LeetCode progress, including easy, medium and hard problems solved"></a>
