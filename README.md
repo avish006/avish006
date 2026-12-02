@@ -17,7 +17,7 @@ I’m finishing my CS degree at VIT Bhopal in 2027 and looking for an **AI engin
 </p>
 
 <p align="center">
-<a href="https://github.com/avish006?tab=overview"><img src="./assets/profile/github-overview.svg" width="49.5%" alt="GitHub overview: original public repositories, stars earned, and merged pull requests"></a> <a href="https://github.com/avish006?tab=repositories"><img src="./assets/profile/github-languages.svg" width="49.5%" alt="Primary languages of my public non-fork repositories"></a>
+<a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=avish006&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github&amp;border_color=30363D&amp;rank_icon=github" width="49%" alt="Avish's GitHub stats: stars, commits, pull requests, issues, and contributions"></a> <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=avish006&amp;theme=github-dark-blue&amp;border=30363D" width="49%" alt="Avish's GitHub streak: total contributions, current streak, and longest streak"></a>
 </p>
 
 ## Featured projects
