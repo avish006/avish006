@@ -1,4 +1,6 @@
-[![Hello, There! — drawn over my actual contribution calendar](./assets/profile/avish.svg)](https://github.com/avish006?tab=overview)
+<p align="center">
+  <img src="./assets/profile/banner.svg" width="100%" />
+</p>
 
 Hey, I'm Avish! I'm currently studying Computer Science at VIT Bhopal and spend a good chunk of my time experimenting with AI and building things that I find interesting.
 
