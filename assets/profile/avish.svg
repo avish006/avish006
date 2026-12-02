@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="224" viewBox="0 0 1024 224" role="img" aria-labelledby="title desc">
+<title id="title">Hey There!</title>
+<desc id="desc">A bright green dot lights up a GitHub-style contribution grid to spell Hey There!</desc>
+<defs>
+  <rect id="tile" x="2" y="2" width="12" height="12" rx="2.8"/>
+  <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><use xlink:href="#tile" fill="#122019"/></pattern>
+  <clipPath id="edges"><rect width="1024" height="224" rx="14"/></clipPath>
+</defs>
+<style>
+  .letters{fill:#57df83}
+  .pen{display:none}
+  @media (prefers-reduced-motion:no-preference){
+    .letters use{animation:light .18s ease-out var(--at) backwards}
+    .pen{display:inline;animation:depart .2s ease-out 3.99s forwards}
+    @keyframes light{from{fill:#122019}45%{fill:#b6ffbf}to{fill:#57df83}}
+    @keyframes depart{to{opacity:0}}
+  }
+</style>
+<g clip-path="url(#edges)">
+<rect width="100%" height="100%" fill="#0d1511"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<use xlink:href="#tile" x="16" y="0" fill="#132b22"/><use xlink:href="#tile" x="96" y="0" fill="#132b22"/><use xlink:href="#tile" x="128" y="0" fill="#132b22"/><use xlink:href="#tile" x="144" y="0" fill="#132b22"/><use xlink:href="#tile" x="240" y="0" fill="#132b22"/><use xlink:href="#tile" x="272" y="0" fill="#173c2b"/><use xlink:href="#tile" x="544" y="0" fill="#132b22"/><use xlink:href="#tile" x="560" y="0" fill="#132b22"/><use xlink:href="#tile" x="672" y="0" fill="#132b22"/><use xlink:href="#tile" x="688" y="0" fill="#132b22"/><use xlink:href="#tile" x="784" y="0" fill="#132b22"/><use xlink:href="#tile" x="80" y="16" fill="#132b22"/><use xlink:href="#tile" x="112" y="16" fill="#173c2b"/><use xlink:href="#tile" x="176" y="16" fill="#173c2b"/><use xlink:href="#tile" x="208" y="16" fill="#132b22"/><use xlink:href="#tile" x="256" y="16" fill="#132b22"/><use xlink:href="#tile" x="272" y="16" fill="#132b22"/><use xlink:href="#tile" x="288" y="16" fill="#132b22"/><use xlink:href="#tile" x="336" y="16" fill="#132b22"/><use xlink:href="#tile" x="400" y="16" fill="#132b22"/><use xlink:href="#tile" x="576" y="16" fill="#173c2b"/><use xlink:href="#tile" x="608" y="16" fill="#132b22"/><use xlink:href="#tile" x="720" y="16" fill="#173c2b"/><use xlink:href="#tile" x="848" y="16" fill="#132b22"/><use xlink:href="#tile" x="896" y="16" fill="#132b22"/><use xlink:href="#tile" x="912" y="16" fill="#173c2b"/><use xlink:href="#tile" x="0" y="32" fill="#173c2b"/><use xlink:href="#tile" x="80" y="32" fill="#132b22"/><use xlink:href="#tile" x="96" y="32" fill="#132b22"/><use xlink:href="#tile" x="240" y="32" fill="#132b22"/><use xlink:href="#tile" x="272" y="32" fill="#132b22"/><use xlink:href="#tile" x="352" y="32" fill="#173c2b"/><use xlink:href="#tile" x="448" y="32" fill="#173c2b"/><use xlink:href="#tile" x="496" y="32" fill="#132b22"/><use xlink:href="#tile" x="576" y="32" fill="#132b22"/><use xlink:href="#tile" x="624" y="32" fill="#132b22"/><use xlink:href="#tile" x="816" y="32" fill="#132b22"/><use xlink:href="#tile" x="832" y="32" fill="#132b22"/><use xlink:href="#tile" x="848" y="32" fill="#132b22"/><use xlink:href="#tile" x="864" y="32" fill="#173c2b"/><use xlink:href="#tile" x="960" y="32" fill="#132b22"/><use xlink:href="#tile" x="992" y="32" fill="#173c2b"/><use xlink:href="#tile" x="64" y="48" fill="#132b22"/><use xlink:href="#tile" x="144" y="48" fill="#132b22"/><use xlink:href="#tile" x="176" y="48" fill="#132b22"/><use xlink:href="#tile" x="208" y="48" fill="#132b22"/><use xlink:href="#tile" x="304" y="48" fill="#132b22"/><use xlink:href="#tile" x="544" y="48" fill="#132b22"/><use xlink:href="#tile" x="640" y="48" fill="#132b22"/><use xlink:href="#tile" x="832" y="48" fill="#132b22"/><use xlink:href="#tile" x="912" y="48" fill="#132b22"/><use xlink:href="#tile" x="144" y="64" fill="#132b22"/><use xlink:href="#tile" x="176" y="64" fill="#173c2b"/><use xlink:href="#tile" x="192" y="64" fill="#132b22"/><use xlink:href="#tile" x="240" y="64" fill="#132b22"/><use xlink:href="#tile" x="272" y="64" fill="#132b22"/><use xlink:href="#tile" x="304" y="64" fill="#132b22"/><use xlink:href="#tile" x="352" y="64" fill="#173c2b"/><use xlink:href="#tile" x="448" y="64" fill="#132b22"/><use xlink:href="#tile" x="480" y="64" fill="#132b22"/><use xlink:href="#tile" x="624" y="64" fill="#132b22"/><use xlink:href="#tile" x="640" y="64" fill="#132b22"/><use xlink:href="#tile" x="656" y="64" fill="#132b22"/><use xlink:href="#tile" x="672" y="64" fill="#132b22"/><use xlink:href="#tile" x="736" y="64" fill="#132b22"/><use xlink:href="#tile" x="784" y="64" fill="#132b22"/><use xlink:href="#tile" x="944" y="64" fill="#132b22"/><use xlink:href="#tile" x="992" y="64" fill="#173c2b"/><use xlink:href="#tile" x="0" y="80" fill="#132b22"/><use xlink:href="#tile" x="48" y="80" fill="#132b22"/><use xlink:href="#tile" x="112" y="80" fill="#132b22"/><use xlink:href="#tile" x="144" y="80" fill="#132b22"/><use xlink:href="#tile" x="176" y="80" fill="#173c2b"/><use xlink:href="#tile" x="192" y="80" fill="#132b22"/><use xlink:href="#tile" x="416" y="80" fill="#132b22"/><use xlink:href="#tile" x="432" y="80" fill="#132b22"/><use xlink:href="#tile" x="592" y="80" fill="#132b22"/><use xlink:href="#tile" x="608" y="80" fill="#132b22"/><use xlink:href="#tile" x="736" y="80" fill="#132b22"/><use xlink:href="#tile" x="800" y="80" fill="#132b22"/><use xlink:href="#tile" x="16" y="96" fill="#132b22"/><use xlink:href="#tile" x="80" y="96" fill="#132b22"/><use xlink:href="#tile" x="240" y="96" fill="#132b22"/><use xlink:href="#tile" x="512" y="96" fill="#132b22"/><use xlink:href="#tile" x="560" y="96" fill="#132b22"/><use xlink:href="#tile" x="640" y="96" fill="#132b22"/><use xlink:href="#tile" x="960" y="96" fill="#132b22"/><use xlink:href="#tile" x="976" y="96" fill="#173c2b"/><use xlink:href="#tile" x="992" y="96" fill="#132b22"/><use xlink:href="#tile" x="0" y="112" fill="#132b22"/><use xlink:href="#tile" x="16" y="112" fill="#173c2b"/><use xlink:href="#tile" x="320" y="112" fill="#132b22"/><use xlink:href="#tile" x="336" y="112" fill="#132b22"/><use xlink:href="#tile" x="480" y="112" fill="#132b22"/><use xlink:href="#tile" x="736" y="112" fill="#173c2b"/><use xlink:href="#tile" x="880" y="112" fill="#132b22"/><use xlink:href="#tile" x="1008" y="112" fill="#132b22"/><use xlink:href="#tile" x="0" y="128" fill="#173c2b"/><use xlink:href="#tile" x="48" y="128" fill="#132b22"/><use xlink:href="#tile" x="64" y="128" fill="#132b22"/><use xlink:href="#tile" x="112" y="128" fill="#132b22"/><use xlink:href="#tile" x="256" y="128" fill="#173c2b"/><use xlink:href="#tile" x="272" y="128" fill="#132b22"/><use xlink:href="#tile" x="288" y="128" fill="#132b22"/><use xlink:href="#tile" x="416" y="128" fill="#173c2b"/><use xlink:href="#tile" x="544" y="128" fill="#132b22"/><use xlink:href="#tile" x="608" y="128" fill="#173c2b"/><use xlink:href="#tile" x="672" y="128" fill="#132b22"/><use xlink:href="#tile" x="816" y="128" fill="#132b22"/><use xlink:href="#tile" x="896" y="128" fill="#132b22"/><use xlink:href="#tile" x="112" y="144" fill="#132b22"/><use xlink:href="#tile" x="144" y="144" fill="#132b22"/><use xlink:href="#tile" x="336" y="144" fill="#132b22"/><use xlink:href="#tile" x="576" y="144" fill="#132b22"/><use xlink:href="#tile" x="704" y="144" fill="#132b22"/><use xlink:href="#tile" x="784" y="144" fill="#132b22"/><use xlink:href="#tile" x="800" y="144" fill="#132b22"/><use xlink:href="#tile" x="912" y="144" fill="#173c2b"/><use xlink:href="#tile" x="960" y="144" fill="#132b22"/><use xlink:href="#tile" x="976" y="144" fill="#173c2b"/><use xlink:href="#tile" x="1008" y="144" fill="#132b22"/><use xlink:href="#tile" x="208" y="160" fill="#132b22"/><use xlink:href="#tile" x="288" y="160" fill="#173c2b"/><use xlink:href="#tile" x="448" y="160" fill="#132b22"/><use xlink:href="#tile" x="768" y="160" fill="#132b22"/><use xlink:href="#tile" x="928" y="160" fill="#173c2b"/><use xlink:href="#tile" x="976" y="160" fill="#132b22"/><use xlink:href="#tile" x="64" y="176" fill="#132b22"/><use xlink:href="#tile" x="112" y="176" fill="#132b22"/><use xlink:href="#tile" x="128" y="176" fill="#132b22"/><use xlink:href="#tile" x="160" y="176" fill="#132b22"/><use xlink:href="#tile" x="192" y="176" fill="#132b22"/><use xlink:href="#tile" x="256" y="176" fill="#132b22"/><use xlink:href="#tile" x="304" y="176" fill="#173c2b"/><use xlink:href="#tile" x="448" y="176" fill="#132b22"/><use xlink:href="#tile" x="464" y="176" fill="#132b22"/><use xlink:href="#tile" x="496" y="176" fill="#132b22"/><use xlink:href="#tile" x="528" y="176" fill="#132b22"/><use xlink:href="#tile" x="544" y="176" fill="#132b22"/><use xlink:href="#tile" x="624" y="176" fill="#132b22"/><use xlink:href="#tile" x="800" y="176" fill="#132b22"/><use xlink:href="#tile" x="976" y="176" fill="#173c2b"/><use xlink:href="#tile" x="1008" y="176" fill="#132b22"/><use xlink:href="#tile" x="80" y="192" fill="#132b22"/><use xlink:href="#tile" x="160" y="192" fill="#132b22"/><use xlink:href="#tile" x="192" y="192" fill="#132b22"/><use xlink:href="#tile" x="288" y="192" fill="#132b22"/><use xlink:href="#tile" x="336" y="192" fill="#132b22"/><use xlink:href="#tile" x="368" y="192" fill="#132b22"/><use xlink:href="#tile" x="432" y="192" fill="#132b22"/><use xlink:href="#tile" x="448" y="192" fill="#132b22"/><use xlink:href="#tile" x="720" y="192" fill="#132b22"/><use xlink:href="#tile" x="880" y="192" fill="#132b22"/><use xlink:href="#tile" x="896" y="192" fill="#173c2b"/><use xlink:href="#tile" x="48" y="208" fill="#132b22"/><use xlink:href="#tile" x="80" y="208" fill="#132b22"/><use xlink:href="#tile" x="176" y="208" fill="#132b22"/><use xlink:href="#tile" x="240" y="208" fill="#132b22"/><use xlink:href="#tile" x="256" y="208" fill="#132b22"/><use xlink:href="#tile" x="352" y="208" fill="#132b22"/><use xlink:href="#tile" x="480" y="208" fill="#173c2b"/><use xlink:href="#tile" x="496" y="208" fill="#132b22"/><use xlink:href="#tile" x="512" y="208" fill="#132b22"/><use xlink:href="#tile" x="544" y="208" fill="#132b22"/><use xlink:href="#tile" x="592" y="208" fill="#173c2b"/><use xlink:href="#tile" x="624" y="208" fill="#132b22"/><use xlink:href="#tile" x="752" y="208" fill="#132b22"/><use xlink:href="#tile" x="768" y="208" fill="#132b22"/><use xlink:href="#tile" x="800" y="208" fill="#132b22"/><use xlink:href="#tile" x="832" y="208" fill="#132b22"/><use xlink:href="#tile" x="944" y="208" fill="#132b22"/>
+<g class="letters"><use xlink:href="#tile" x="96" y="48" style="--at:0.180s"/>
+<use xlink:href="#tile" x="96" y="64" style="--at:0.201s"/>
+<use xlink:href="#tile" x="96" y="80" style="--at:0.223s"/>
+<use xlink:href="#tile" x="96" y="96" style="--at:0.244s"/>
+<use xlink:href="#tile" x="112" y="96" style="--at:0.265s"/>
+<use xlink:href="#tile" x="128" y="96" style="--at:0.287s"/>
+<use xlink:href="#tile" x="144" y="96" style="--at:0.308s"/>
+<use xlink:href="#tile" x="160" y="96" style="--at:0.329s"/>
+<use xlink:href="#tile" x="160" y="80" style="--at:0.351s"/>
+<use xlink:href="#tile" x="160" y="64" style="--at:0.372s"/>
+<use xlink:href="#tile" x="160" y="48" style="--at:0.393s"/>
+<use xlink:href="#tile" x="160" y="112" style="--at:0.478s"/>
+<use xlink:href="#tile" x="160" y="128" style="--at:0.500s"/>
+<use xlink:href="#tile" x="160" y="144" style="--at:0.521s"/>
+<use xlink:href="#tile" x="96" y="144" style="--at:0.606s"/>
+<use xlink:href="#tile" x="96" y="128" style="--at:0.628s"/>
+<use xlink:href="#tile" x="96" y="112" style="--at:0.649s"/>
+<use xlink:href="#tile" x="208" y="80" style="--at:0.804s"/>
+<use xlink:href="#tile" x="224" y="80" style="--at:0.825s"/>
+<use xlink:href="#tile" x="240" y="80" style="--at:0.847s"/>
+<use xlink:href="#tile" x="256" y="96" style="--at:0.877s"/>
+<use xlink:href="#tile" x="256" y="112" style="--at:0.898s"/>
+<use xlink:href="#tile" x="240" y="112" style="--at:0.919s"/>
+<use xlink:href="#tile" x="224" y="112" style="--at:0.941s"/>
+<use xlink:href="#tile" x="208" y="112" style="--at:0.962s"/>
+<use xlink:href="#tile" x="192" y="112" style="--at:0.983s"/>
+<use xlink:href="#tile" x="192" y="96" style="--at:1.005s"/>
+<use xlink:href="#tile" x="192" y="128" style="--at:1.047s"/>
+<use xlink:href="#tile" x="208" y="144" style="--at:1.077s"/>
+<use xlink:href="#tile" x="224" y="144" style="--at:1.099s"/>
+<use xlink:href="#tile" x="240" y="144" style="--at:1.120s"/>
+<use xlink:href="#tile" x="256" y="144" style="--at:1.141s"/>
+<use xlink:href="#tile" x="288" y="80" style="--at:1.237s"/>
+<use xlink:href="#tile" x="288" y="96" style="--at:1.258s"/>
+<use xlink:href="#tile" x="288" y="112" style="--at:1.279s"/>
+<use xlink:href="#tile" x="304" y="128" style="--at:1.310s"/>
+<use xlink:href="#tile" x="320" y="128" style="--at:1.331s"/>
+<use xlink:href="#tile" x="336" y="128" style="--at:1.352s"/>
+<use xlink:href="#tile" x="352" y="128" style="--at:1.373s"/>
+<use xlink:href="#tile" x="352" y="112" style="--at:1.395s"/>
+<use xlink:href="#tile" x="352" y="96" style="--at:1.416s"/>
+<use xlink:href="#tile" x="352" y="80" style="--at:1.437s"/>
+<use xlink:href="#tile" x="352" y="144" style="--at:1.523s"/>
+<use xlink:href="#tile" x="336" y="160" style="--at:1.553s"/>
+<use xlink:href="#tile" x="320" y="160" style="--at:1.574s"/>
+<use xlink:href="#tile" x="304" y="160" style="--at:1.595s"/>
+<use xlink:href="#tile" x="432" y="48" style="--at:1.822s"/>
+<use xlink:href="#tile" x="448" y="48" style="--at:1.843s"/>
+<use xlink:href="#tile" x="464" y="48" style="--at:1.865s"/>
+<use xlink:href="#tile" x="464" y="64" style="--at:1.886s"/>
+<use xlink:href="#tile" x="464" y="80" style="--at:1.907s"/>
+<use xlink:href="#tile" x="464" y="96" style="--at:1.929s"/>
+<use xlink:href="#tile" x="464" y="112" style="--at:1.950s"/>
+<use xlink:href="#tile" x="464" y="128" style="--at:1.971s"/>
+<use xlink:href="#tile" x="464" y="144" style="--at:1.992s"/>
+<use xlink:href="#tile" x="480" y="48" style="--at:2.122s"/>
+<use xlink:href="#tile" x="496" y="48" style="--at:2.143s"/>
+<use xlink:href="#tile" x="528" y="48" style="--at:2.186s"/>
+<use xlink:href="#tile" x="528" y="64" style="--at:2.207s"/>
+<use xlink:href="#tile" x="528" y="80" style="--at:2.229s"/>
+<use xlink:href="#tile" x="528" y="96" style="--at:2.250s"/>
+<use xlink:href="#tile" x="544" y="96" style="--at:2.271s"/>
+<use xlink:href="#tile" x="528" y="112" style="--at:2.301s"/>
+<use xlink:href="#tile" x="528" y="128" style="--at:2.323s"/>
+<use xlink:href="#tile" x="528" y="144" style="--at:2.344s"/>
+<use xlink:href="#tile" x="592" y="144" style="--at:2.429s"/>
+<use xlink:href="#tile" x="592" y="128" style="--at:2.451s"/>
+<use xlink:href="#tile" x="592" y="112" style="--at:2.472s"/>
+<use xlink:href="#tile" x="592" y="96" style="--at:2.493s"/>
+<use xlink:href="#tile" x="576" y="80" style="--at:2.523s"/>
+<use xlink:href="#tile" x="560" y="80" style="--at:2.545s"/>
+<use xlink:href="#tile" x="640" y="80" style="--at:2.651s"/>
+<use xlink:href="#tile" x="656" y="80" style="--at:2.673s"/>
+<use xlink:href="#tile" x="672" y="80" style="--at:2.694s"/>
+<use xlink:href="#tile" x="688" y="96" style="--at:2.724s"/>
+<use xlink:href="#tile" x="688" y="112" style="--at:2.745s"/>
+<use xlink:href="#tile" x="672" y="112" style="--at:2.767s"/>
+<use xlink:href="#tile" x="656" y="112" style="--at:2.788s"/>
+<use xlink:href="#tile" x="640" y="112" style="--at:2.809s"/>
+<use xlink:href="#tile" x="624" y="112" style="--at:2.831s"/>
+<use xlink:href="#tile" x="624" y="96" style="--at:2.852s"/>
+<use xlink:href="#tile" x="624" y="128" style="--at:2.895s"/>
+<use xlink:href="#tile" x="640" y="144" style="--at:2.925s"/>
+<use xlink:href="#tile" x="656" y="144" style="--at:2.946s"/>
+<use xlink:href="#tile" x="672" y="144" style="--at:2.967s"/>
+<use xlink:href="#tile" x="688" y="144" style="--at:2.989s"/>
+<use xlink:href="#tile" x="720" y="80" style="--at:3.084s"/>
+<use xlink:href="#tile" x="720" y="96" style="--at:3.105s"/>
+<use xlink:href="#tile" x="736" y="96" style="--at:3.127s"/>
+<use xlink:href="#tile" x="720" y="112" style="--at:3.157s"/>
+<use xlink:href="#tile" x="720" y="128" style="--at:3.178s"/>
+<use xlink:href="#tile" x="720" y="144" style="--at:3.199s"/>
+<use xlink:href="#tile" x="752" y="80" style="--at:3.295s"/>
+<use xlink:href="#tile" x="768" y="80" style="--at:3.316s"/>
+<use xlink:href="#tile" x="816" y="80" style="--at:3.380s"/>
+<use xlink:href="#tile" x="832" y="80" style="--at:3.401s"/>
+<use xlink:href="#tile" x="848" y="80" style="--at:3.423s"/>
+<use xlink:href="#tile" x="864" y="96" style="--at:3.453s"/>
+<use xlink:href="#tile" x="864" y="112" style="--at:3.474s"/>
+<use xlink:href="#tile" x="848" y="112" style="--at:3.495s"/>
+<use xlink:href="#tile" x="832" y="112" style="--at:3.517s"/>
+<use xlink:href="#tile" x="816" y="112" style="--at:3.538s"/>
+<use xlink:href="#tile" x="800" y="112" style="--at:3.559s"/>
+<use xlink:href="#tile" x="800" y="96" style="--at:3.581s"/>
+<use xlink:href="#tile" x="800" y="128" style="--at:3.623s"/>
+<use xlink:href="#tile" x="816" y="144" style="--at:3.653s"/>
+<use xlink:href="#tile" x="832" y="144" style="--at:3.675s"/>
+<use xlink:href="#tile" x="848" y="144" style="--at:3.696s"/>
+<use xlink:href="#tile" x="864" y="144" style="--at:3.717s"/>
+<use xlink:href="#tile" x="896" y="48" style="--at:3.852s"/>
+<use xlink:href="#tile" x="896" y="64" style="--at:3.873s"/>
+<use xlink:href="#tile" x="896" y="80" style="--at:3.895s"/>
+<use xlink:href="#tile" x="896" y="96" style="--at:3.916s"/>
+<use xlink:href="#tile" x="896" y="112" style="--at:3.937s"/>
+<use xlink:href="#tile" x="896" y="144" style="--at:3.980s"/></g>
+<g class="pen"><g transform="translate(104 56)"><g><circle r="12" fill="#83ff9b" opacity=".13"/><circle r="7" fill="#9cffad"/><circle r="3.5" fill="#e4ffe5"/><animateMotion dur="3.8s" begin=".18s" path="M0 0 L0 16 L0 32 L0 48 L16 48 L32 48 L48 48 L64 48 L64 32 L64 16 L64 0 L64 64 L64 80 L64 96 L0 96 L0 80 L0 64 L112 32 L128 32 L144 32 L160 48 L160 64 L144 64 L128 64 L112 64 L96 64 L96 48 L96 80 L112 96 L128 96 L144 96 L160 96 L192 32 L192 48 L192 64 L208 80 L224 80 L240 80 L256 80 L256 64 L256 48 L256 32 L256 96 L240 112 L224 112 L208 112 L336 0 L352 0 L368 0 L368 16 L368 32 L368 48 L368 64 L368 80 L368 96 L384 0 L400 0 L432 0 L432 16 L432 32 L432 48 L448 48 L432 64 L432 80 L432 96 L496 96 L496 80 L496 64 L496 48 L480 32 L464 32 L544 32 L560 32 L576 32 L592 48 L592 64 L576 64 L560 64 L544 64 L528 64 L528 48 L528 80 L544 96 L560 96 L576 96 L592 96 L624 32 L624 48 L640 48 L624 64 L624 80 L624 96 L656 32 L672 32 L720 32 L736 32 L752 32 L768 48 L768 64 L752 64 L736 64 L720 64 L704 64 L704 48 L704 80 L720 96 L736 96 L752 96 L768 96 L800 0 L800 16 L800 32 L800 48 L800 64 L800 96" calcMode="paced" fill="freeze"/></g></g></g>
+</g></svg>
