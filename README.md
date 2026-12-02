@@ -1,4 +1,4 @@
-![Avish Sinha · AI engineering and applied ML](./assets/profile/avish.svg)
+![AI engineering / applied ML — illustrated evening workspace](./assets/profile/avish.svg)
 
 I’m Avish, a final-year computer science student at VIT Bhopal, graduating in 2027. I build search systems for documents, evaluate tool-using agents, and contribute to Haystack. I’m looking for an **AI engineering internship**.
 
