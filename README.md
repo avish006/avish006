@@ -4,10 +4,11 @@ I’m Avish, a final-year computer science student at VIT Bhopal, graduating in 
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
-<picture>
-  <source media="(max-width: 640px)" srcset="./assets/profile/highlights-mobile.svg">
-  <img src="./assets/profile/highlights.svg" width="100%" alt="Kaggle Notebooks Expert, peak rank 1,429 out of 60,000+, with one silver and five bronze medals. Published upstash-haystack on PyPI. Ranked 42nd of 6,912 in Flipkart Gridlock 2.0.">
-</picture>
+<p>
+  <a href="https://www.kaggle.com/avish006/code"><img src="./assets/profile/kaggle-card.svg" width="274" alt="Kaggle Notebooks Expert · peak rank 1,429 of 60,000+"></a>
+  <a href="https://haystack.deepset.ai/integrations/upstash/"><img src="./assets/profile/contribution.svg" width="274" alt="upstash-haystack · published Python package"></a>
+  <a href="https://leetcode.com/u/avish006/"><img src="./assets/profile/leetcode.svg" width="274" alt="Avish’s LeetCode progress, including easy, medium and hard problems solved"></a>
+</p>
 
 ## Featured projects
 
@@ -30,11 +31,39 @@ I’m Avish, a final-year computer science student at VIT Bhopal, graduating in 
 
 ## Tech stack
 
-<img src="./assets/profile/python.svg" width="27" height="27" alt=""> Python &nbsp; · &nbsp; <img src="./assets/profile/pytorch.svg" width="27" height="27" alt=""> PyTorch &nbsp; · &nbsp; <img src="./assets/profile/scikitlearn.svg" width="27" height="27" alt=""> scikit-learn &nbsp; · &nbsp; <img src="./assets/profile/fastapi.svg" width="27" height="27" alt=""> FastAPI &nbsp; · &nbsp; <img src="./assets/profile/postgresql.svg" width="27" height="27" alt=""> PostgreSQL &nbsp; · &nbsp; <img src="./assets/profile/docker.svg" width="27" height="27" alt=""> Docker
+**Core tools**
 
-- **Retrieval** — Haystack, FAISS, BM25, BGE embeddings, Upstash Vector
-- **Agents and evaluation** — LangGraph, LangChain, CrewAI, MCP, DeepEval, Ragas
-- **Data and deployment** — SQL, pandas, NumPy, Hugging Face, GitHub Actions
+<img src="./assets/profile/stack/python.svg" height="34" alt="Python">
+<img src="./assets/profile/stack/pytorch.svg" height="34" alt="PyTorch">
+<img src="./assets/profile/stack/scikitlearn.svg" height="34" alt="scikit-learn">
+<img src="./assets/profile/stack/fastapi.svg" height="34" alt="FastAPI">
+<img src="./assets/profile/stack/postgresql.svg" height="34" alt="PostgreSQL">
+<img src="./assets/profile/stack/docker.svg" height="34" alt="Docker">
+
+**Retrieval**
+
+<img src="./assets/profile/stack/haystack.svg" height="34" alt="Haystack">
+<img src="./assets/profile/stack/meta.svg" height="34" alt="FAISS">
+<img src="./assets/profile/stack/bm25.svg" height="34" alt="BM25">
+<img src="./assets/profile/stack/bge.svg" height="34" alt="BGE embeddings">
+<img src="./assets/profile/stack/upstash.svg" height="34" alt="Upstash Vector">
+
+**Agents and evaluation**
+
+<img src="./assets/profile/stack/langgraph.svg" height="34" alt="LangGraph">
+<img src="./assets/profile/stack/langchain.svg" height="34" alt="LangChain">
+<img src="./assets/profile/stack/crewai.svg" height="34" alt="CrewAI">
+<img src="./assets/profile/stack/modelcontextprotocol.svg" height="34" alt="MCP">
+<img src="./assets/profile/stack/deepeval.svg" height="34" alt="DeepEval">
+<img src="./assets/profile/stack/ragas.svg" height="34" alt="Ragas">
+
+**Data and deployment**
+
+<img src="./assets/profile/stack/sql.svg" height="34" alt="SQL">
+<img src="./assets/profile/stack/pandas.svg" height="34" alt="pandas">
+<img src="./assets/profile/stack/numpy.svg" height="34" alt="NumPy">
+<img src="./assets/profile/stack/huggingface.svg" height="34" alt="Hugging Face">
+<img src="./assets/profile/stack/githubactions.svg" height="34" alt="GitHub Actions">
 
 ## Competitions and notebooks
 
