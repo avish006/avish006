@@ -1,6 +1,8 @@
 ![Hey There!](./assets/profile/avish.svg)
 
-I’m Avish, a final-year computer science student at VIT Bhopal, graduating in 2027. I build search systems for documents, evaluate tool-using agents, and contribute to Haystack. I’m looking for an **AI engineering internship**.
+I’m Avish. One of my favorite parts of Kaggle is seeing what someone else did with the same dataset. I’ve learned a lot by trying ideas from other people’s notebooks, changing one thing at a time, and sharing my own experiments. These days I build tools that let me trace an AI answer back to the page it came from or replay the steps an agent took before it made a mistake. Away from the keyboard, I play chess, follow Formula 1, listen to classical music, and read about history.
+
+I’m finishing my CS degree at VIT Bhopal in 2027 and looking for an **AI engineering internship**.
 
 [LinkedIn](https://www.linkedin.com/in/avish-sinha/) &nbsp;·&nbsp; [Email](mailto:avishsinha10@gmail.com) &nbsp;·&nbsp; [Kaggle notebooks](https://www.kaggle.com/avish006/code) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/avish006/)
 
@@ -49,5 +51,3 @@ My [Kaggle notebooks](https://www.kaggle.com/avish006/code) have earned **100+ f
 - [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/1DE22K271YAV)
 
 </details>
-
-Outside of tech, I play chess, follow Formula 1, and listen to classical music.
