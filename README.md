@@ -1,6 +1,10 @@
 ![Hey There!](./assets/profile/avish.svg)
 
-I’m Avish. One of my favorite parts of Kaggle is seeing what someone else did with the same dataset. I’ve learned a lot by trying ideas from other people’s notebooks, changing one thing at a time, and sharing my own experiments. These days I build tools that let me trace an AI answer back to the page it came from or replay the steps an agent took before it made a mistake. Away from the keyboard, I play chess, follow Formula 1, listen to classical music, and read about history.
+I’m Avish. I like building things I’ll reach for again. My teammates and I made a study planner for a hackathon and ended up using it to revise for our own exams. I built a little Windows music player for much the same reason. I wanted to skip tracks without leaving my editor, and I liked the idea of the album art spinning on my desktop like a record.
+
+I started in data science, exploring questions like where startup funding goes in India. I still share experiments on Kaggle. These days I’m especially interested in what happens when someone actually uses an AI system. Can a caller switch between Hindi and English while booking a clinic visit? Can a reader jump straight to the chart that supports an answer? I enjoy working on those details, tracing what went wrong, and contributing pieces other developers can reuse.
+
+Away from code, I play chess, follow Formula 1, listen to classical music, and read about history.
 
 I’m finishing my CS degree at VIT Bhopal in 2027 and looking for an **AI engineering internship**.
 
