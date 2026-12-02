@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile/banner.svg" width="100%" />
+  <img src="./assets/banner.svg" width="100%" />
 </p>
 
 Hey, I'm Avish! I'm currently studying Computer Science at VIT Bhopal and spend a good chunk of my time experimenting with AI and building things that I find interesting.
