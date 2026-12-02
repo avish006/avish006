@@ -21,6 +21,19 @@ Graduating in 2027 · Open to **AI Engineering Internships**
 <a href="https://www.kaggle.com/avish006/code"><img src="./assets/profile/kaggle-card.svg" width="33%" alt="Kaggle Notebooks Expert · peak rank 1,429 of 60,000+"></a> <a href="https://haystack.deepset.ai/integrations/upstash/"><img src="./assets/profile/contribution.svg" width="33%" alt="upstash-haystack · published Python package"></a> <a href="https://leetcode.com/u/avish006/"><img src="./assets/profile/leetcode.svg" width="33%" alt="Avish’s LeetCode progress, including easy, medium and hard problems solved"></a>
 </p>
 
+## Tech stack
+
+<table>
+  <tr><td><strong>Core tools</strong></td><td><img src="./assets/profile/stack/python.svg" height="29" alt="Python">&nbsp;<img src="./assets/profile/stack/pytorch.svg" height="29" alt="PyTorch">&nbsp;<img src="./assets/profile/stack/scikitlearn.svg" height="29" alt="scikit-learn">&nbsp;<img src="./assets/profile/stack/fastapi.svg" height="29" alt="FastAPI">&nbsp;<img src="./assets/profile/stack/postgresql.svg" height="29" alt="PostgreSQL">&nbsp;<img src="./assets/profile/stack/docker.svg" height="29" alt="Docker"></td></tr>
+  <tr><td><strong>Retrieval</strong></td><td><img src="./assets/profile/stack/haystack.svg" height="29" alt="Haystack">&nbsp;<img src="./assets/profile/stack/meta.svg" height="29" alt="FAISS">&nbsp;<img src="./assets/profile/stack/bm25.svg" height="29" alt="BM25">&nbsp;<img src="./assets/profile/stack/bge.svg" height="29" alt="BGE embeddings">&nbsp;<img src="./assets/profile/stack/upstash.svg" height="29" alt="Upstash Vector"></td></tr>
+  <tr><td><strong>Agents and evaluation</strong></td><td><img src="./assets/profile/stack/langgraph.svg" height="29" alt="LangGraph">&nbsp;<img src="./assets/profile/stack/langchain.svg" height="29" alt="LangChain">&nbsp;<img src="./assets/profile/stack/crewai.svg" height="29" alt="CrewAI">&nbsp;<img src="./assets/profile/stack/modelcontextprotocol.svg" height="29" alt="MCP">&nbsp;<img src="./assets/profile/stack/deepeval.svg" height="29" alt="DeepEval">&nbsp;<img src="./assets/profile/stack/ragas.svg" height="29" alt="Ragas"></td></tr>
+  <tr><td><strong>Data and deployment</strong></td><td><img src="./assets/profile/stack/sql.svg" height="29" alt="SQL">&nbsp;<img src="./assets/profile/stack/pandas.svg" height="29" alt="pandas">&nbsp;<img src="./assets/profile/stack/numpy.svg" height="29" alt="NumPy">&nbsp;<img src="./assets/profile/stack/huggingface.svg" height="29" alt="Hugging Face">&nbsp;<img src="./assets/profile/stack/githubactions.svg" height="29" alt="GitHub Actions"></td></tr>
+</table>
+
+## Competitions and notebooks
+
+My [Kaggle notebooks](https://www.kaggle.com/avish006/code) have earned **100+ forks and 150+ upvotes**. I placed **181st of 1,500+** in the Shell AI fuel blend prediction challenge. At CodeVerse, our team reached the finals with [Pathwise](https://github.com/crowaltz24/pathwise), a study planner we used for our own exams.
+
 <p align="center">
 <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=avish006&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github&amp;border_color=30363D&amp;rank_icon=github" width="49%" alt="Avish's GitHub stats: stars, commits, pull requests, issues, and contributions"></a> <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="https://streak-stats.demolab.com?user=avish006&amp;theme=github-dark-blue&amp;border=30363D" width="49%" alt="Avish's GitHub streak: total contributions, current streak, and longest streak"></a>
 </p>
@@ -43,19 +56,6 @@ Graduating in 2027 · Open to **AI Engineering Internships**
 </table>
 
 **Also on GitHub** &nbsp; [Deep Research Agent](https://github.com/avish006/deep-research-agent) · [Job Hunt AI Agent](https://github.com/avish006/job-hunt-agent) · [Pathwise](https://github.com/crowaltz24/pathwise)
-
-## Tech stack
-
-<table>
-  <tr><td><strong>Core tools</strong></td><td><img src="./assets/profile/stack/python.svg" height="29" alt="Python">&nbsp;<img src="./assets/profile/stack/pytorch.svg" height="29" alt="PyTorch">&nbsp;<img src="./assets/profile/stack/scikitlearn.svg" height="29" alt="scikit-learn">&nbsp;<img src="./assets/profile/stack/fastapi.svg" height="29" alt="FastAPI">&nbsp;<img src="./assets/profile/stack/postgresql.svg" height="29" alt="PostgreSQL">&nbsp;<img src="./assets/profile/stack/docker.svg" height="29" alt="Docker"></td></tr>
-  <tr><td><strong>Retrieval</strong></td><td><img src="./assets/profile/stack/haystack.svg" height="29" alt="Haystack">&nbsp;<img src="./assets/profile/stack/meta.svg" height="29" alt="FAISS">&nbsp;<img src="./assets/profile/stack/bm25.svg" height="29" alt="BM25">&nbsp;<img src="./assets/profile/stack/bge.svg" height="29" alt="BGE embeddings">&nbsp;<img src="./assets/profile/stack/upstash.svg" height="29" alt="Upstash Vector"></td></tr>
-  <tr><td><strong>Agents and evaluation</strong></td><td><img src="./assets/profile/stack/langgraph.svg" height="29" alt="LangGraph">&nbsp;<img src="./assets/profile/stack/langchain.svg" height="29" alt="LangChain">&nbsp;<img src="./assets/profile/stack/crewai.svg" height="29" alt="CrewAI">&nbsp;<img src="./assets/profile/stack/modelcontextprotocol.svg" height="29" alt="MCP">&nbsp;<img src="./assets/profile/stack/deepeval.svg" height="29" alt="DeepEval">&nbsp;<img src="./assets/profile/stack/ragas.svg" height="29" alt="Ragas"></td></tr>
-  <tr><td><strong>Data and deployment</strong></td><td><img src="./assets/profile/stack/sql.svg" height="29" alt="SQL">&nbsp;<img src="./assets/profile/stack/pandas.svg" height="29" alt="pandas">&nbsp;<img src="./assets/profile/stack/numpy.svg" height="29" alt="NumPy">&nbsp;<img src="./assets/profile/stack/huggingface.svg" height="29" alt="Hugging Face">&nbsp;<img src="./assets/profile/stack/githubactions.svg" height="29" alt="GitHub Actions"></td></tr>
-</table>
-
-## Competitions and notebooks
-
-My [Kaggle notebooks](https://www.kaggle.com/avish006/code) have earned **100+ forks and 150+ upvotes**. I placed **181st of 1,500+** in the Shell AI fuel blend prediction challenge. At CodeVerse, our team reached the finals with [Pathwise](https://github.com/crowaltz24/pathwise), a study planner we used for our own exams.
 
 <details>
 <summary>Credentials</summary>
