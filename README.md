@@ -9,10 +9,6 @@
   <img src="./assets/banner.svg" width="100%" />
 </p>
 
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" />
-</p>
-
 Hey, I'm Avish! A Computer Science student at VIT Bhopal who enjoys experimenting with AI and building things out of curiosity. I started with data science before finding my way into AI engineering.
 
 These days, I'm exploring **RAG, Context Engineering, Harness Engineering, AI Agents, MCPs, Voice AI and Workflow Automation.** I also enjoy contributing to open source and building side projects just because I want them to exist.
